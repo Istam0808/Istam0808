@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#8b949e" opacity=".14"/>
+    </pattern>
+    <radialGradient id="o1"><stop offset="0" stop-color="#1f6feb" stop-opacity=".45"/><stop offset="1" stop-color="#1f6feb" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2"><stop offset="0" stop-color="#a371f7" stop-opacity=".3"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#1f6feb" stop-opacity="0"/><stop offset=".5" stop-color="#58a6ff"/><stop offset="1" stop-color="#a371f7" stop-opacity="0"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="150" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace}
+    @keyframes d1{0%,100%{transform:translate(0,0)}50%{transform:translate(90px,10px)}}
+    @keyframes d2{0%,100%{transform:translate(0,0)}50%{transform:translate(-90px,-10px)}}
+    .o1{animation:d1 14s ease-in-out infinite}
+    .o2{animation:d2 17s ease-in-out infinite}
+    @keyframes sweep{0%{transform:translateX(-700px)}100%{transform:translateX(1200px)}}
+    .sw{animation:sweep 6s linear infinite}
+    @keyframes type{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    .ty{transform-box:fill-box;transform-origin:left center;animation:type 2s steps(33) .4s both}
+    @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+    .cur{animation:blink 1.05s infinite}
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="150" fill="#0d1117"/>
+    <circle class="o1" cx="300" cy="150" r="260" fill="url(#o1)"/>
+    <circle class="o2" cx="900" cy="0" r="240" fill="url(#o2)"/>
+    <rect width="1200" height="150" fill="url(#dots)"/>
+    <rect class="sw" x="0" y="0" width="700" height="2" fill="url(#edge)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="149" rx="19.5" fill="none" stroke="#30363d"/>
+
+  <text class="sans" x="600" y="66" text-anchor="middle" font-size="26" font-weight="700" fill="#e6edf3">Thanks for stopping by</text>
+  <clipPath id="tc"><rect class="ty" x="438" y="84" width="324" height="30"/></clipPath>
+  <g clip-path="url(#tc)"><text class="mono" x="438" y="104" font-size="16"><tspan fill="#3fb950">❯</tspan><tspan fill="#8b949e"> let's build something together</tspan></text>
+  <rect class="cur" x="752" y="90" width="9" height="18" fill="#58a6ff"/></g>
+</svg>
