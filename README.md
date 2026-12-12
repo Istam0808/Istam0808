@@ -24,10 +24,11 @@ Full-stack engineer and **COO at MODE Corporation** — we automate businesses w
 <!-- ============ PRODUCTS ============ -->
 ## 🚀 What I'm building
 
+<!-- На экранах уже 700px подставляются вертикальные версии карточек (*-m.svg) -->
 <p align="center">
-  <a href="https://www.ieltsmode.com/"><img src="./assets/card-ieltsmode.svg" width="32%" alt="IELTSMODE — mock IELTS platform" /></a>
-  <a href="https://examode.uz"><img src="./assets/card-examode.svg" width="32%" alt="examode — CEFR exams for learning centers" /></a>
-  <a href="https://brink.uz"><img src="./assets/card-brink.svg" width="32%" alt="Brink — dropout early warning (beta)" /></a>
+  <a href="https://www.ieltsmode.com/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Istam0808/Istam0808/main/assets/card-ieltsmode-m.svg" /><img src="./assets/card-ieltsmode.svg" width="100%" alt="IELTSMODE — mock IELTS platform" /></picture></a>
+  <a href="https://examode.uz"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Istam0808/Istam0808/main/assets/card-examode-m.svg" /><img src="./assets/card-examode.svg" width="100%" alt="examode — CEFR exams for learning centers" /></picture></a>
+  <a href="https://brink.uz"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Istam0808/Istam0808/main/assets/card-brink-m.svg" /><img src="./assets/card-brink.svg" width="100%" alt="Brink — dropout early warning (beta)" /></picture></a>
 </p>
 
 <p align="center"><sub>Client work: <a href="https://fm-it.uz">fm-it.uz</a> — IT school site & student platform (Next.js · Django · Three.js)</sub></p>
@@ -48,29 +49,12 @@ Full-stack engineer and **COO at MODE Corporation** — we automate businesses w
   <img src="https://skillicons.dev/icons?i=docker,aws,gcp,git,github,figma,vscode&theme=dark" alt="tools" />
 </p>
 
-<!-- ============ ANALYTICS ============ -->
-## 📊 GitHub analytics
-
-<!-- Карточки генерирует GitHub Action (.github/workflows/profile.yml) прямо в этот репозиторий,
-     поэтому они не зависят от перегруженных публичных Vercel-инстансов -->
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="profile details" />
-</p>
-<p align="center">
-  <img src="./profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="stats" />
-  <img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="49%" alt="top languages" />
-</p>
+<!-- ============ ACTIVITY ============ -->
+## 📊 GitHub activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Istam0808&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="streak" />
 </p>
-
-<!--
-  Если хочешь вернуть классические карточки github-readme-stats — задеплой свой инстанс
-  (Fork https://github.com/anuraghazra/github-readme-stats → Import в Vercel → env PAT_1 = твой токен)
-  и замени домен ниже на свой:
-  <img src="https://YOUR-INSTANCE.vercel.app/api?username=Istam0808&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
--->
 
 <!-- ============ SNAKE ============ -->
 <p align="center">
