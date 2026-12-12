@@ -4,10 +4,10 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Istam0808&label=views&color=1f6feb&style=flat-square&labelColor=161b22" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Istam0808?style=flat-square&color=1f6feb&labelColor=161b22&label=followers" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Istam0808?affiliations=OWNER&style=flat-square&color=1f6feb&labelColor=161b22&label=stars" alt="Stars" />
-  <a href="https://www.youtube.com/watch?v=mYfy9GUgCNA"><img src="https://img.shields.io/badge/▶_video_intro-da3633?style=flat-square&labelColor=161b22&logo=youtube&logoColor=white" alt="Video intro" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Istam0808&label=views&color=1f6feb&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Istam0808?style=flat-square&color=1f6feb&label=followers" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Istam0808?affiliations=OWNER&style=flat-square&color=1f6feb&label=stars" alt="Stars" />
+  <a href="https://www.youtube.com/watch?v=mYfy9GUgCNA"><img src="https://img.shields.io/badge/video-intro-da3633?style=flat-square&logo=youtube&logoColor=white" alt="Video intro" /></a>
 </p>
 
 <!-- ============ ABOUT ============ -->
@@ -94,5 +94,5 @@ Full-stack engineer and **COO at MODE Corporation** — we automate businesses w
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=110&section=footer" alt="footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
 </p>
