@@ -83,7 +83,7 @@
     <text class="t" style="animation-delay:2.45s" x="712" y="234"><tspan fill="#d2a8ff">back </tspan><tspan fill="#484f58">  → </tspan><tspan fill="#c9d1d9">Django DRF · FastAPI · Node</tspan></text>
     <text class="t" style="animation-delay:2.7s" x="712" y="260"><tspan fill="#56d4dd">data </tspan><tspan fill="#484f58">  → </tspan><tspan fill="#c9d1d9">PostgreSQL · Redis · Mongo</tspan></text>
     <text class="t" style="animation-delay:3.2s" x="712" y="292"><tspan fill="#3fb950">❯</tspan><tspan fill="#e6edf3"> ship --prod</tspan></text>
-    <text class="t" style="animation-delay:3.8s" x="712" y="316"><tspan fill="#3fb950">✓ deployed</tspan><tspan fill="#8b949e"> · ieltsmode · examode</tspan></text>
+    <text class="t" style="animation-delay:3.8s" x="712" y="316"><tspan fill="#3fb950">✓ deployed</tspan><tspan fill="#8b949e"> · ieltsmode · edumode · examode</tspan></text>
     <g class="t" style="animation-delay:4.1s">
       <text x="712" y="342" fill="#3fb950" font-size="15">❯</text>
       <rect class="cur" x="730" y="329" width="9" height="17" fill="#58a6ff"/>
