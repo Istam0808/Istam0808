@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="236" viewBox="0 0 640 236" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+  <rect x=".5" y=".5" width="639" height="235" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="32" y="64" font-size="32" font-weight="600" fill="#58a6ff">EduMode</text>
+  <rect x="208" y="38" width="70" height="34" rx="17.0" fill="none" stroke="#9e6a03"/>
+  <text x="243.0" y="61.5" text-anchor="middle" font-size="18" font-weight="500" fill="#d29922">Beta</text>
+  <text x="32" y="118" font-size="25" fill="#8b949e">One system for learning centers:</text>
+  <text x="32" y="150" font-size="25" fill="#8b949e">attendance, payments, homework and exams</text>
+  <circle cx="41" cy="194" r="8" fill="#3fb950"/>
+  <text x="58" y="201" font-size="21" fill="#8b949e">Flutter, Next.js</text>
+  <text x="608" y="201" text-anchor="end" font-size="21" fill="#8b949e">edumode.uz</text>
+</svg>
