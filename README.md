@@ -27,6 +27,7 @@ Full-stack engineer and **COO at MODE Corporation** — we automate businesses w
 <!-- На экранах уже 700px подставляются вертикальные версии карточек (*-m.svg) -->
 <p align="center">
   <a href="https://www.ieltsmode.com/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Istam0808/Istam0808/main/assets/card-ieltsmode-m.svg" /><img src="./assets/card-ieltsmode.svg" width="100%" alt="IELTSMODE — mock IELTS platform" /></picture></a>
+  <a href="https://www.edumode.uz/"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Istam0808/Istam0808/main/assets/card-edumode-m.svg" /><img src="./assets/card-edumode.svg" width="100%" alt="EduMode — one system for learning centers (beta)" /></picture></a>
   <a href="https://examode.uz"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Istam0808/Istam0808/main/assets/card-examode-m.svg" /><img src="./assets/card-examode.svg" width="100%" alt="examode — CEFR exams for learning centers" /></picture></a>
   <a href="https://brink.uz"><picture><source media="(max-width: 700px)" srcset="https://raw.githubusercontent.com/Istam0808/Istam0808/main/assets/card-brink-m.svg" /><img src="./assets/card-brink.svg" width="100%" alt="Brink — dropout early warning (beta)" /></picture></a>
 </p>
